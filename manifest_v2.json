@@ -1,0 +1,75 @@
+{
+  "item": {
+    "id": "com.aircraft.tfdc",
+    "restype": "quick_app",
+    "name": "飞机大战",
+    "description": "休闲小游戏,欢迎体验.\n点击屏幕移动战机，战机自动发射子弹，击落敌机累积分数，历史最高分存在本地。\n三种敌机：普通机（100 HP）、中型（500 HP）、大型（1000 HP），越大的越难打。\n四种道具（掉落率 18%，显示在屏幕上）：双 双发子弹、盾 (护盾）、炸 全屏炸弹（秒杀所有敌机并计分）、慢 敌机减速。每种持续约 150 帧。\n交流QQ群:975091865(仅pro系列通过实机测试,其余设备遇到问题可以加群反馈!!!)",
+    "preview": [
+      "media/xiaomi_band_pro-2026-12-07-23-21-17.png",
+      "media/xiaomi_band_10-2026-12-07-23-20-28.png",
+      "media/xiaomi_band_pro-2026-12-07-23-21-09.png"
+    ],
+    "icon": "media/hero_WH_100x100px.jpg",
+    "cover": "media/页面 1 (1).png",
+    "author": [
+      {
+        "name": "bandbbs_1268268",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.2.0",
+      "file_name": "downloads/com.aircraft.tfdc.release.1.2.0.rpk",
+      "versionCode": 18
+    },
+    "xmrw5xring": {
+      "version": "1.2.0",
+      "file_name": "downloads/com.aircraft.tfdc.release.1.2.0.rpk",
+      "versionCode": 18
+    },
+    "xmrw6": {
+      "version": "1.2.0",
+      "file_name": "downloads/com.aircraft.tfdc.release.1.2.0.rpk",
+      "versionCode": 18
+    },
+    "xmb10": {
+      "version": "1.2.0",
+      "file_name": "downloads/com.aircraft.tfdc.release.1.2.0.rpk",
+      "versionCode": 18
+    },
+    "xmb10nfc": {
+      "version": "1.2.0",
+      "file_name": "downloads/com.aircraft.tfdc.release.1.2.0.rpk",
+      "versionCode": 18
+    },
+    "xmb10p": {
+      "version": "1.2.0",
+      "file_name": "downloads/com.aircraft.tfdc.release.1.2.0.rpk",
+      "versionCode": 18
+    },
+    "xmb11": {
+      "version": "1.2.0",
+      "file_name": "downloads/com.aircraft.tfdc.release.1.2.0.rpk",
+      "versionCode": 18
+    },
+    "xmb11nfc": {
+      "version": "1.2.0",
+      "file_name": "downloads/com.aircraft.tfdc.release.1.2.0.rpk",
+      "versionCode": 18
+    },
+    "xmb9": {
+      "version": "1.2.0",
+      "file_name": "downloads/com.aircraft.tfdc.release.1.2.0.rpk",
+      "versionCode": 18
+    },
+    "xmb9p": {
+      "version": "1.2.0",
+      "file_name": "downloads/com.aircraft.tfdc.release.1.2.0.rpk",
+      "versionCode": 18
+    }
+  },
+  "ext": {}
+}
