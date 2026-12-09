@@ -53,39 +53,6 @@
         }
       ]
     },
-    "xmb10": {
-      "version": "1.2.3",
-      "file_name": "downloads/com.tfdc.aircraft.release.1.2.3.rpk",
-      "versionCode": 21,
-      "updatelogs": [
-        {
-          "version": "1.2.3",
-          "content": "1.修复了部分设备无法退出的问题"
-        }
-      ]
-    },
-    "xmb10nfc": {
-      "version": "1.2.3",
-      "file_name": "downloads/com.tfdc.aircraft.release.1.2.3.rpk",
-      "versionCode": 21,
-      "updatelogs": [
-        {
-          "version": "1.2.3",
-          "content": "1.修复了部分设备无法退出的问题"
-        }
-      ]
-    },
-    "xmb10p": {
-      "version": "1.2.3",
-      "file_name": "downloads/com.tfdc.aircraft.release.1.2.3.rpk",
-      "versionCode": 21,
-      "updatelogs": [
-        {
-          "version": "1.2.3",
-          "content": "1.修复了部分设备无法退出的问题"
-        }
-      ]
-    },
     "xmb11": {
       "version": "1.2.3",
       "file_name": "downloads/com.tfdc.aircraft.release.1.2.3.rpk",
